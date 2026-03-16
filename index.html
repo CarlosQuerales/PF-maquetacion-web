@@ -1,74 +1,619 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Carlos M. Querales Daza – Customer Success Engineer, SaaS Project Manager & Full Stack Developer portfolio." />
+  <title>Carlos Querales · Engineer & Developer</title>
 
+  <!-- Google Fonts: Syne (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
 
-  <title>Carlos Querales | AI &amp; Web Development Specialist</title>
-
-  <link rel="stylesheet" href="style.css">
-  <!-- boxicons -->
-  <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
-
-  <!-- remixicons -->
-  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet"/>
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=PT+Mono&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  
 
-    <header>
-      <!-- Logo -->
-      <a href="" class="logo">Carlos Querales</a>
+  <!-- ========================================================
+       NAVIGATION
+  ======================================================== -->
+  <nav class="navbar" id="navbar" aria-label="Main navigation">
+    <div class="nav-inner container">
+      <a href="#hero" class="nav-logo" aria-label="Go to top">
+        <span class="logo-bracket">{</span>CQ<span class="logo-bracket">}</span>
+      </a>
 
-        <!-- Truco para que el botón sea clickeable sin usar JAVASCRIPT -->
-        <input type="checkbox" name="checkbox" id="menu-toggle">
-        <label for="menu-toggle" class="menu-icon-action">
-            <div class='bx bx-menu' id="menu-icon"></div>
-        </label>
-
-      <ul class="navlist">
-        <li><a href="">About Us</a></li>
-        <li><a href="">Mission</a></li>
-        <li><a href="">Resources</a></li>
-        <li><a href="">Contact Us</a></li>
+      <!-- Desktop links -->
+      <ul class="nav-links" role="list">
+        <li><a href="#about"         class="nav-link">About</a></li>
+        <li><a href="#skills"        class="nav-link">Skills</a></li>
+        <li><a href="#experience"    class="nav-link">Experience</a></li>
+        <li><a href="#projects"      class="nav-link">Projects</a></li>
+        <li><a href="#certifications"class="nav-link">Certs</a></li>
+        <li><a href="#contact"       class="nav-link nav-link--cta">Contact</a></li>
       </ul>
 
-    </header>
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="ham-line"></span>
+        <span class="ham-line"></span>
+        <span class="ham-line"></span>
+      </button>
+    </div>
 
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+      <ul class="mobile-links" role="list">
+        <li><a href="#about"          class="mobile-link">About</a></li>
+        <li><a href="#skills"         class="mobile-link">Skills</a></li>
+        <li><a href="#experience"     class="mobile-link">Experience</a></li>
+        <li><a href="#projects"       class="mobile-link">Projects</a></li>
+        <li><a href="#certifications" class="mobile-link">Certifications</a></li>
+        <li><a href="#contact"        class="mobile-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
 
-    <!-- hero section -->
-    <section class="hero">
-      <div class="hero-text">
-        <h5>AI &amp; Web Development Specialist</h5>
-        <h4>Carlos Querales</h4>
-        <h1>Where the Magic Happens</h1>
-        <p>This is where the magic takes place with AI and Web Development. Turning bold ideas into powerful digital experiences through cutting-edge technology and creative problem-solving.</p>
+  <main>
 
-        <a href="">Explore</a>
-        <a href="#" class="videos"><i class="ri-play-fill"></i>Watch Video</a>
+    <!-- ========================================================
+         HERO SECTION
+    ======================================================== -->
+    <section class="hero" id="hero" aria-labelledby="hero-name">
+
+      <!-- Animated grid background -->
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+
+      <!-- Floating orbs for atmosphere -->
+      <div class="orb orb--1" aria-hidden="true"></div>
+      <div class="orb orb--2" aria-hidden="true"></div>
+      <div class="orb orb--3" aria-hidden="true"></div>
+
+      <div class="hero-content container">
+
+        <div class="hero-text">
+          <!-- Status badge -->
+          <div class="hero-badge reveal">
+            <span class="badge-dot"></span>
+            Available for new opportunities
+          </div>
+
+          <h1 class="hero-name reveal" id="hero-name">
+            Carlos<br />
+            <span class="hero-name--accent">Querales</span>
+          </h1>
+
+          <!-- Typing effect target -->
+          <p class="hero-title reveal" aria-live="polite">
+            <span id="typing-target"></span><span class="cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-intro reveal">
+            Technical Customer Success Engineer and Web Developer with
+            <strong>8+ years</strong> of experience building reliable SaaS systems,
+            WordPress platforms, and customer-facing integrations across international markets.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a href="#experience" class="btn btn--primary">View Experience</a>
+            <a href="#projects"   class="btn btn--outline">View Projects</a>
+            <a href="#contact"    class="btn btn--ghost">Contact Me</a>
+          </div>
+
+          <!-- Tech strip -->
+          <div class="hero-tech-strip reveal" aria-label="Key technologies">
+            <span>WordPress</span>
+            <span>PHP</span>
+            <span>JavaScript</span>
+            <span>HubSpot</span>
+            <span>AWS</span>
+            <span>Salesforce</span>
+          </div>
+        </div>
+
+        <div class="hero-image-wrap reveal">
+          <!--
+            AI IMAGE PROMPT:
+            Modern developer workspace, laptop with code editor open showing JavaScript,
+            futuristic UI dashboards glowing on secondary screens, dark modern minimal
+            office, cinematic dramatic side-lighting, deep navy and electric-blue tones,
+            shallow depth of field, photorealistic, 4K, editorial tech aesthetic
+          -->
+          <div class="hero-img-placeholder" role="img" aria-label="Hero workspace illustration placeholder">
+            <div class="placeholder-inner">
+              <div class="placeholder-screen">
+                <div class="code-line cl-1"></div>
+                <div class="code-line cl-2"></div>
+                <div class="code-line cl-3"></div>
+                <div class="code-line cl-4"></div>
+                <div class="code-line cl-5"></div>
+              </div>
+              <p class="placeholder-label">Replace with AI-generated image<br/><em>(see prompt in HTML comment above)</em></p>
+            </div>
+          </div>
+        </div>
+
       </div>
-      <div class="hero-img">
-        <img src="/proyecto final curso/assets/images/istockphoto-1139528694-612x612.jpg" alt="">
+
+      <!-- Scroll cue -->
+      <a href="#about" class="scroll-cue" aria-label="Scroll to about section">
+        <span class="scroll-cue__arrow"></span>
+      </a>
+    </section>
+
+    <!-- ========================================================
+         ABOUT SECTION
+    ======================================================== -->
+    <section class="about section" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+
+        <div class="about-text">
+          <span class="section-label reveal">About Me</span>
+          <h2 class="section-heading reveal" id="about-heading">
+            Engineering reliability,<br />one integration at a time.
+          </h2>
+          <p class="about-body reveal">
+            I'm a Technical Customer Success Engineer and Full Stack Web Developer with over
+            <strong>8 years of experience</strong> delivering digital solutions for SaaS platforms
+            and global clients. My work sits at the intersection of engineering and
+            customer outcomes — I don't just build systems, I make sure they <em>work</em>
+            for the people who depend on them.
+          </p>
+          <p class="about-body reveal">
+            From diagnosing complex incidents to architecting WordPress solutions and
+            automating workflows with HubSpot and Salesforce, I bring both technical depth
+            and clear communication to every engagement.
+          </p>
+
+          <!-- Stats row -->
+          <div class="about-stats reveal">
+            <div class="stat">
+              <span class="stat-num">8+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">3</span>
+              <span class="stat-label">Core Disciplines</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">∞</span>
+              <span class="stat-label">Problems Solved</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-image reveal">
+          <!--
+            AI IMAGE PROMPT:
+            Modern flat illustration of a software engineer sitting at a dual-monitor
+            workstation, surrounded by floating UI cards showing cloud infrastructure
+            dashboards, API integrations, and collaboration tools; clean vector style;
+            navy blue and electric blue color palette; isometric perspective; Stripe/Linear
+            aesthetic
+          -->
+          <div class="about-img-placeholder" role="img" aria-label="About illustration placeholder">
+            <div class="placeholder-inner">
+              <div class="about-illustration">
+                <div class="ill-monitor"></div>
+                <div class="ill-card ill-card--1"></div>
+                <div class="ill-card ill-card--2"></div>
+                <div class="ill-card ill-card--3"></div>
+              </div>
+              <p class="placeholder-label">Replace with AI-generated illustration<br/><em>(see prompt in HTML comment above)</em></p>
+            </div>
+          </div>
+        </div>
+
       </div>
     </section>
 
+    <!-- ========================================================
+         SKILLS SECTION
+    ======================================================== -->
+    <section class="skills section section--dark" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <span class="section-label section-label--light reveal">Expertise</span>
+        <h2 class="section-heading section-heading--light reveal" id="skills-heading">
+          Skills &amp; Technologies
+        </h2>
 
-    <div class="icons">
-        <a href="#"><i class="ri-instagram-line"></i></a>
-        <a href="#"><i class="ri-youtube-line"></i></a>
-        <a href="#"><i class="ri-github-fill"></i></a>
+        <div class="skills-grid">
+
+          <!-- Category 1: Customer Success -->
+          <div class="skill-category reveal">
+            <div class="skill-category__header">
+              <span class="skill-category__icon" aria-hidden="true">◈</span>
+              <h3 class="skill-category__title">Customer Success &amp; SaaS</h3>
+            </div>
+            <div class="skill-cards">
+              <div class="skill-card">Customer Success Management</div>
+              <div class="skill-card">Technical Account Management</div>
+              <div class="skill-card">Incident Management</div>
+              <div class="skill-card">ITIL Service Continuity</div>
+            </div>
+          </div>
+
+          <!-- Category 2: Development -->
+          <div class="skill-category reveal">
+            <div class="skill-category__header">
+              <span class="skill-category__icon" aria-hidden="true">◇</span>
+              <h3 class="skill-category__title">Development</h3>
+            </div>
+            <div class="skill-cards">
+              <div class="skill-card">WordPress + ACF Pro</div>
+              <div class="skill-card">Custom Themes</div>
+              <div class="skill-card">PHP</div>
+              <div class="skill-card">JavaScript (ES6+)</div>
+              <div class="skill-card">HTML5</div>
+              <div class="skill-card">CSS3</div>
+            </div>
+          </div>
+
+          <!-- Category 3: Tools -->
+          <div class="skill-category reveal">
+            <div class="skill-category__header">
+              <span class="skill-category__icon" aria-hidden="true">◉</span>
+              <h3 class="skill-category__title">Tools &amp; Platforms</h3>
+            </div>
+            <div class="skill-cards">
+              <div class="skill-card">HubSpot</div>
+              <div class="skill-card">Salesforce</div>
+              <div class="skill-card">JIRA</div>
+              <div class="skill-card">Pipefy</div>
+              <div class="skill-card">AWS</div>
+              <div class="skill-card">MySQL</div>
+              <div class="skill-card">Firebase</div>
+              <div class="skill-card">Linux</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         EXPERIENCE SECTION
+    ======================================================== -->
+    <section class="experience section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <span class="section-label reveal">Career</span>
+        <h2 class="section-heading reveal" id="experience-heading">Professional Experience</h2>
+
+        <div class="timeline">
+
+          <!-- Job 1 -->
+          <article class="timeline-item reveal" aria-label="Elevation Web, Customer Success Engineer">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="marker-dot"></span>
+              <span class="marker-line"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card__header">
+                <div>
+                  <h3 class="timeline-role">Customer Success Engineer</h3>
+                  <span class="timeline-company">Elevation Web</span>
+                </div>
+                <span class="timeline-date">2021 – Present</span>
+              </div>
+              <ul class="timeline-details" role="list">
+                <li>Managed technical onboarding and integration support for SaaS clients across WordPress and cloud-based platforms.</li>
+                <li>Reduced incident resolution time by implementing structured escalation workflows and runbooks.</li>
+                <li>Led cross-functional collaborations with dev, marketing, and ops teams to deliver seamless customer experiences.</li>
+                <li>Built and maintained custom WordPress solutions including ACF Pro configurations, performance optimizations, and plugin integrations.</li>
+              </ul>
+              <div class="timeline-impact">
+                <span class="impact-badge">↑ CSAT Scores</span>
+                <span class="impact-badge">⚡ Faster Resolutions</span>
+                <span class="impact-badge">🔗 Integrations</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Job 2 -->
+          <article class="timeline-item reveal" aria-label="PDS S.A, Problem Management Lead">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="marker-dot"></span>
+              <span class="marker-line"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card__header">
+                <div>
+                  <h3 class="timeline-role">Problem Management &amp; Customer Success Lead</h3>
+                  <span class="timeline-company">PDS S.A</span>
+                </div>
+                <span class="timeline-date">2018 – 2021</span>
+              </div>
+              <ul class="timeline-details" role="list">
+                <li>Owned the full problem management lifecycle for business-critical SaaS products servicing enterprise clients.</li>
+                <li>Defined and enforced ITIL-aligned service continuity protocols, reducing P1 incidents by driving root-cause analysis.</li>
+                <li>Served as primary technical liaison between international clients and internal engineering teams.</li>
+                <li>Rolled out CRM automation workflows in HubSpot and Salesforce, improving pipeline visibility for the CS team.</li>
+              </ul>
+              <div class="timeline-impact">
+                <span class="impact-badge">📉 Incident Reduction</span>
+                <span class="impact-badge">🌐 Global Clients</span>
+                <span class="impact-badge">⚙️ ITIL Compliance</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Job 3 -->
+          <article class="timeline-item reveal" aria-label="Intersouth S.A, Software Developer">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="marker-dot"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card__header">
+                <div>
+                  <h3 class="timeline-role">Software Developer</h3>
+                  <span class="timeline-company">Intersouth S.A</span>
+                </div>
+                <span class="timeline-date">2014 – 2016</span>
+              </div>
+              <ul class="timeline-details" role="list">
+                <li>Developed and maintained internal web applications using PHP, JavaScript, HTML5, and MySQL.</li>
+                <li>Contributed to front-end development efforts and collaborated with design teams to build responsive interfaces.</li>
+                <li>Supported database administration and backend logic for business management systems.</li>
+              </ul>
+              <div class="timeline-impact">
+                <span class="impact-badge">💻 PHP / JS</span>
+                <span class="impact-badge">🗄️ MySQL</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         PROJECTS SECTION
+    ======================================================== -->
+    <section class="projects section section--dark" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <span class="section-label section-label--light reveal">Work</span>
+        <h2 class="section-heading section-heading--light reveal" id="projects-heading">Featured Projects</h2>
+
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <article class="project-card reveal" tabindex="0" aria-label="WordPress Performance Optimization project">
+            <div class="project-card__top">
+              <span class="project-number" aria-hidden="true">01</span>
+              <div class="project-links">
+                <span class="project-link-icon" aria-hidden="true" title="View project">↗</span>
+              </div>
+            </div>
+            <h3 class="project-title">WordPress Performance Optimization</h3>
+            <p class="project-desc">
+              End-to-end audit and optimization of a high-traffic WordPress site.
+              Implemented caching strategies, asset minification, lazy loading, and
+              database query optimization — achieving significant Core Web Vitals improvements.
+            </p>
+            <div class="project-stack">
+              <span>WordPress</span>
+              <span>PHP</span>
+              <span>WP-CLI</span>
+              <span>Redis</span>
+              <span>Cloudflare</span>
+            </div>
+            <div class="project-card__glow" aria-hidden="true"></div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal" tabindex="0" aria-label="SaaS Incident Management System project">
+            <div class="project-card__top">
+              <span class="project-number" aria-hidden="true">02</span>
+              <div class="project-links">
+                <span class="project-link-icon" aria-hidden="true" title="View project">↗</span>
+              </div>
+            </div>
+            <h3 class="project-title">SaaS Incident Management System</h3>
+            <p class="project-desc">
+              Designed and deployed a structured incident management workflow using JIRA
+              and Pipefy, integrating automated alerts and escalation paths aligned
+              with ITIL service continuity best practices.
+            </p>
+            <div class="project-stack">
+              <span>JIRA</span>
+              <span>Pipefy</span>
+              <span>ITIL</span>
+              <span>Slack API</span>
+            </div>
+            <div class="project-card__glow" aria-hidden="true"></div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" tabindex="0" aria-label="Marketing Automation Integration project">
+            <div class="project-card__top">
+              <span class="project-number" aria-hidden="true">03</span>
+              <div class="project-links">
+                <span class="project-link-icon" aria-hidden="true" title="View project">↗</span>
+              </div>
+            </div>
+            <h3 class="project-title">Marketing Automation Integration</h3>
+            <p class="project-desc">
+              Built a bi-directional sync between HubSpot CRM and a custom WordPress
+              lead-capture portal. Automated contact segmentation, email sequences,
+              and pipeline stage transitions using HubSpot Workflows and REST APIs.
+            </p>
+            <div class="project-stack">
+              <span>HubSpot</span>
+              <span>WordPress</span>
+              <span>REST API</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="project-card__glow" aria-hidden="true"></div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal" tabindex="0" aria-label="Custom WordPress Plugin Development project">
+            <div class="project-card__top">
+              <span class="project-number" aria-hidden="true">04</span>
+              <div class="project-links">
+                <span class="project-link-icon" aria-hidden="true" title="View project">↗</span>
+              </div>
+            </div>
+            <h3 class="project-title">Custom WordPress Plugin Development</h3>
+            <p class="project-desc">
+              Engineered a bespoke WordPress plugin leveraging ACF Pro for dynamic
+              content management, custom post types, and REST API endpoints — enabling
+              a headless CMS architecture for a client's marketing site.
+            </p>
+            <div class="project-stack">
+              <span>PHP</span>
+              <span>ACF Pro</span>
+              <span>WordPress REST API</span>
+              <span>MySQL</span>
+            </div>
+            <div class="project-card__glow" aria-hidden="true"></div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         CERTIFICATIONS SECTION
+    ======================================================== -->
+    <section class="certifications section" id="certifications" aria-labelledby="certs-heading">
+      <div class="container">
+        <span class="section-label reveal">Learning</span>
+        <h2 class="section-heading reveal" id="certs-heading">Certifications</h2>
+
+        <div class="certs-grid">
+
+          <div class="cert-card reveal" role="listitem">
+            <div class="cert-card__icon" aria-hidden="true">🎓</div>
+            <div class="cert-card__body">
+              <h3 class="cert-title">Responsive Web Design</h3>
+              <span class="cert-issuer">freeCodeCamp</span>
+            </div>
+            <span class="cert-status cert-status--done">Certified</span>
+          </div>
+
+          <div class="cert-card reveal" role="listitem">
+            <div class="cert-card__icon" aria-hidden="true">⚡</div>
+            <div class="cert-card__body">
+              <h3 class="cert-title">JavaScript &amp; jQuery</h3>
+              <span class="cert-issuer">Udemy</span>
+            </div>
+            <span class="cert-status cert-status--done">Certified</span>
+          </div>
+
+          <div class="cert-card reveal" role="listitem">
+            <div class="cert-card__icon" aria-hidden="true">🚀</div>
+            <div class="cert-card__body">
+              <h3 class="cert-title">Full Stack Web Developer</h3>
+              <span class="cert-issuer">Digital House</span>
+            </div>
+            <span class="cert-status cert-status--progress">In Progress</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         CONTACT SECTION
+    ======================================================== -->
+    <section class="contact section section--dark" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+
+        <div class="contact-info">
+          <span class="section-label section-label--light reveal">Get In Touch</span>
+          <h2 class="section-heading section-heading--light reveal" id="contact-heading">
+            Let's build<br />something great.
+          </h2>
+          <p class="contact-intro reveal">
+            Whether you're looking for a Customer Success Engineer, a WordPress
+            developer, or a technical partner for your SaaS product — I'd love
+            to hear from you.
+          </p>
+
+          <ul class="contact-links reveal" role="list">
+            <li>
+              <a href="https://linkedin.com/in/your-profile" class="contact-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                <span class="contact-link__icon" aria-hidden="true">in</span>
+                <span>linkedin.com/in/your-profile</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/your-username" class="contact-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                <span class="contact-link__icon" aria-hidden="true">gh</span>
+                <span>github.com/your-username</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:your@email.com" class="contact-link" aria-label="Send email">
+                <span class="contact-link__icon" aria-hidden="true">@</span>
+                <span>your@email.com</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contact form (frontend only) -->
+        <div class="contact-form-wrap reveal">
+          <div class="contact-form" role="form" aria-label="Contact form">
+            <div class="form-group">
+              <label for="contact-name" class="form-label">Name</label>
+              <input
+                type="text"
+                id="contact-name"
+                name="name"
+                class="form-input"
+                placeholder="Your full name"
+                autocomplete="name"
+              />
+            </div>
+            <div class="form-group">
+              <label for="contact-email" class="form-label">Email</label>
+              <input
+                type="email"
+                id="contact-email"
+                name="email"
+                class="form-input"
+                placeholder="your@email.com"
+                autocomplete="email"
+              />
+            </div>
+            <div class="form-group">
+              <label for="contact-message" class="form-label">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                class="form-input form-textarea"
+                placeholder="Tell me about your project…"
+                rows="5"
+              ></textarea>
+            </div>
+            <button type="button" class="btn btn--primary btn--full" id="form-submit">
+              Send Message
+            </button>
+            <p class="form-note" id="form-feedback" aria-live="polite"></p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================
+       FOOTER
+  ======================================================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <span class="footer-logo">{CQ}</span>
+      <p class="footer-copy">
+        © <span id="footer-year"></span> Carlos M. Querales Daza · Built with HTML, CSS &amp; Vanilla JS
+      </p>
+      <a href="#hero" class="footer-back" aria-label="Back to top">↑ Top</a>
     </div>
+  </footer>
 
-    <div class="scroll-down">
-        <a href="#"><i class="ri-arrow-down-s-fill"></i></a>
-    </div>
-
-
-
+  <script src="js/main.js"></script>
 </body>
 </html>
